@@ -138,18 +138,18 @@ public record MasterDeveloper(String name, String title, List<EngineeringLens> l
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. CIBERSOC v2.0 — Sparse-Matrix & Crypto Engine</h4>
+      <h4>3. CIBERSOC v2.1 — Federation by Consent &amp; Verifiable Sortition</h4>
       <p>
         <a href="https://github.com/PJ-Oliveira/cibersoc"><code>github.com/PJ-Oliveira/cibersoc</code></a>
       </p>
       <p>
         <img width="103" height="20" src="https://img.shields.io/badge/Python_3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="" />
         <img width="124" height="20" src="https://img.shields.io/badge/Coverage-100.00%25-2EA44F?style=flat-square" alt="" />
-        <img width="89" height="20" src="https://img.shields.io/badge/CSR_Numerics-D97706?style=flat-square" alt="" />
+        <img width="130" height="20" src="https://img.shields.io/badge/Commit--Reveal_Sortition-D97706?style=flat-square" alt="" />
         <img width="95" height="20" src="https://img.shields.io/badge/PySide6_Qt6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="" />
       </p>
       <p>
-        Deterministic macro-simulation system with <b>100.00% automated test coverage</b> and CI verification. Implements <b>Compressed Sparse Row (CSR) iterative matrix solvers</b> (Leontief systems), capacity relaxation, Hamilton quotas, and <b>SHA-256 commit-reveal cryptographic sortition</b> with a native Qt6 desktop UI.
+        Executable model of a federated organisation inspired by Bakunin&rsquo;s <i>Selected Works</i>, with <b>100% line &amp; branch coverage</b>, a mock-free test suite and CI. Encodes <b>twelve explicit refusals</b> (no voting, no command authority) and models <b>consent-based assemblies</b>, revocable delegates drawn by lot, and advisory technical competence. Delegates are drawn by <b>SHA-256 commit&ndash;reveal sortition</b> (HMAC-DRBG, Merkle proofs, Hamilton quotas). Ships a native Qt6 desktop UI and a CLI, localised in EN, PT and ES.
       </p>
     </td>
     <td width="50%" valign="top">
